@@ -21,6 +21,7 @@ This is a game laid over real places, and the real places do most of the work. H
 | The roads | The USGS road map, with the Forest Service's own road numbers, surfaces, maintenance levels and open dates where the agency records them |
 | The creeks | The USGS NHDPlus HR stream map, and the USGS stream gauge's newest reading where one sits on a camp's named water |
 | The wetlands on the map | The U.S. Fish and Wildlife Service's National Wetlands Inventory, mapped from aerial photographs. The edges are approximate |
+| Which kinds of trees grow where | LANDFIRE, the federal vegetation map (2024). The trees themselves are the game's drawing |
 | Peak names | GNIS, the federal place-name record |
 | Tonight's weather and sky cover | The National Weather Service hourly forecast |
 | Smoke | NOAA's satellite smoke maps |
@@ -33,11 +34,25 @@ This is a game laid over real places, and the real places do most of the work. H
 
 ## What's new
 
-**November 19, 2026, 3:53 AM: Forest roads that drive like forest roads**
+**December 3, 2026: Drive me there, up top, and who you play**
 
-- **Dirt and rock.** Forest roads now look the way they drive: brown-grey dirt with rocks and cobbles worked in, two packed wheel tracks, and a rougher middle. Where the Forest Service records crushed rock, there is simply more stone in the dirt.
-- **Paved forest roads look their age:** an old country two-lane, weathered grey asphalt with faint wheel marks and cracks, crumbly edges melting into the shoulder, and no painted lines.
-- **Fold the top panel and the picture starts right under the one thin line,** with no empty band left behind.
+- **The two big buttons moved up.** On a forest's card, "Drive me there" and "Show me a night" now sit at the very top, right under the forest's name.
+- **Who you play.** Man and Woman chips on the title screen. It is the figure you see when you step out of the truck.
+
+**December 2, 2026: Dust, a truck on springs, a field journal, and one goal at a time**
+
+- **Real dust** from each rear wheel on dirt and gravel, drifting with the wind.
+- **The truck rides on springs:** each wheel follows the ground and the body leans and settles.
+- **A field journal.** Get a named creek, peak or camp in the picture, or the real sunset, and a journal page fills in. Share a page as a picture.
+- **One goal, one button,** and a hotbar of tools when you are on foot at camp.
+
+**Also since November 22**
+
+- **The Week** (November 26): six nights, one camp everybody wants, the real forecast, and a public Week board.
+- **Start at camp** (November 26): a new visitor begins beside the rig, two taps from a night.
+- **Two new places** (November 23 and 25): Kisatchie National Forest in Louisiana and Apalachicola National Forest in Florida.
+- **A bear, binoculars, a camera, a tripod and a drone** (November 25), and deer where an agency page says they live.
+- **A minimap, a higher chase view, and stepping out to walk** (November 30).
 
 [Every release, in the changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md)
 
@@ -63,27 +78,32 @@ This is a game laid over real places, and the real places do most of the work. H
 
 Some of the things you see in the game, like the road-number posts at the forks, come from **[Momatio's Asset Lab](https://momatio.com/assets/)**: an AI agent writes a Blender script for each model, renders it, looks at its own renders, fixes what is wrong, and a person reviews the result. Every step is recorded, so you can spin each model and **watch it being made**. Nothing is bought, scanned or copied: each model is built from scratch by its script.
 
-## The four forests
+## The places
 
-Each one has its own page with a picture of a real camp near sunset, dated on the card. New pictures come with each release.
+Seven real places, each with its own page. Five have a picture of a real camp near sunset, dated on the card. [All seven places](https://momatio.com/dispersed3d/forests/) are listed on one page.
 
 <table>
 <tr><td width="240"><a href="https://momatio.com/dispersed3d/share/lolo-national-forest.html"><img src="media/title/lolo-national-forest-wide.jpg" alt="Lolo National Forest" width="240"></a></td><td valign="middle"><strong>Lolo National Forest</strong>, Montana<br><a href="https://momatio.com/dispersed3d/share/lolo-national-forest.html">Tonight's camp, as a picture</a> &nbsp;|&nbsp; <a href="https://momatio.com/dispersed3d/">Play it</a></td></tr>
 <tr><td width="240"><a href="https://momatio.com/dispersed3d/share/custer-gallatin-national-forest.html"><img src="media/title/custer-gallatin-national-forest-wide.jpg" alt="Custer Gallatin National Forest" width="240"></a></td><td valign="middle"><strong>Custer Gallatin National Forest</strong>, Montana<br><a href="https://momatio.com/dispersed3d/share/custer-gallatin-national-forest.html">Tonight's camp, as a picture</a> &nbsp;|&nbsp; <a href="https://momatio.com/dispersed3d/">Play it</a></td></tr>
 <tr><td width="240"><a href="https://momatio.com/dispersed3d/share/beaverhead-deerlodge-national-forest.html"><img src="media/title/beaverhead-deerlodge-national-forest-wide.jpg" alt="Beaverhead-Deerlodge National Forest" width="240"></a></td><td valign="middle"><strong>Beaverhead-Deerlodge National Forest</strong>, Montana<br><a href="https://momatio.com/dispersed3d/share/beaverhead-deerlodge-national-forest.html">Tonight's camp, as a picture</a> &nbsp;|&nbsp; <a href="https://momatio.com/dispersed3d/">Play it</a></td></tr>
 <tr><td width="240"><a href="https://momatio.com/dispersed3d/share/quartzsite-yuma-field-office.html"><img src="media/title/quartzsite-yuma-field-office-wide.jpg" alt="Quartzsite, BLM Yuma Field Office" width="240"></a></td><td valign="middle"><strong>Quartzsite, BLM Yuma Field Office</strong>, Arizona<br><a href="https://momatio.com/dispersed3d/share/quartzsite-yuma-field-office.html">Tonight's camp, as a picture</a> &nbsp;|&nbsp; <a href="https://momatio.com/dispersed3d/">Play it</a></td></tr>
+<tr><td width="240"><a href="https://momatio.com/dispersed3d/share/hurricane-cliffs-washington-county-ut.html"><img src="media/share/hurricane-cliffs-washington-county-ut.jpg" alt="Hurricane Cliffs, Utah" width="240"></a></td><td valign="middle"><strong>Hurricane Cliffs</strong>, Utah (BLM St. George Field Office)<br><a href="https://momatio.com/dispersed3d/share/hurricane-cliffs-washington-county-ut.html">Tonight's camp, as a picture</a> &nbsp;|&nbsp; <a href="https://momatio.com/dispersed3d/">Play it</a></td></tr>
 </table>
+
+Also in the game: [Kisatchie National Forest](https://momatio.com/dispersed3d/forests/kisatchie-national-forest.html), Louisiana, and [Apalachicola National Forest](https://momatio.com/dispersed3d/forests/apalachicola-national-forest.html), Florida.
 
 ## Where it's headed
 
 **Up next**
 
+- **A clearer ride in:** a short goal line while you drive, and short cards about the real place, each from a named source.
+- **A better cockpit view.**
+- **The Week in more places.**
 - **Watching the first strangers' first nights, and making whatever still stops them easier.**
 
 **Ideas we're weighing** (nothing is built until we decide)
 
 - Smaller, faster photos on phones
-- Wildlife: a deer or an elk at dusk
 - Read this card aloud, in the phone's own voice
 
 [The whole roadmap](https://github.com/davelalande/dispersed3d-progress/blob/main/ROADMAP.md)

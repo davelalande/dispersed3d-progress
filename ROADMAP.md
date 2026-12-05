@@ -8,6 +8,66 @@ Jump to: [Live](#live) | [In the preview now](#in-the-preview-now) | [Up next](#
 
 Everything below is in the game you can play today, newest release first.
 
+### December 3, 2026, 4:31 AM: Drive me there, up top, and who you play
+
+- **The two big buttons moved up.** On a forest's card, "Drive me there" and "Show me a night" now sit at the very top, right under the forest's name.
+- **Who you play.** The rig card on the title screen has Man and Woman chips. The man is picked to start, and the game remembers your choice. It is the figure you see when you step out of the truck.
+
+### December 2, 2026, 11:57 AM: Dust, a truck on springs, a field journal, and one goal at a time
+
+- **Real dust.** On dirt and gravel, each rear wheel kicks up a plume that hangs in the air, drifts with the wind, and catches the sun. It takes its color from the soil of the place, not from the grass beside the road. Phones get fewer puffs.
+- **The truck rides on springs.** Each wheel follows the ground, the body leans and settles, and the wheels steer and spin. It is only for the eye; it does not change how the truck drives.
+- **Tree shadows on everything.** On a computer, the roads, the near trees and the stand of forest now take shadows.
+- **A field journal.** Get a named creek, peak or camp in the picture, or the real sunset, and a journal page fills in. Each forest shows how many you have found, and you can share a page as a picture.
+- More in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
+
+### November 30, 2026, 3:09 PM: Step out and walk, a minimap, and a better view from behind
+
+- **Step out with E and walk.** You see yourself in third person, and the driver sits in the seat when you drive.
+- **A round minimap, top right.** It shows roads, water, camps, your goal ringed, and you as an arrow, north up. It is on by default in the Chase views on a computer. Tap it, or press M, for the full map. Press X to hide it; More brings it back.
+- **Key chips and a supplies corner.** On a computer, the keys you can press show at the bottom left, and your speed, fuel and water sit at the bottom right.
+- **A higher Chase near view.** The camera now sits above the roof and looks a little down the road, so you see the road ahead and not the tailgate.
+- More in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
+
+### November 26, 2026, 10:07 AM: A picture right away, and coming back to your week
+
+- **The first second paints a real picture.** The game page now shows a still of your start camp, with the start card on it, before any 3D code has loaded, then fades into the live view. Where a phone or a slow link can't start the 3D right away, that card is the door.
+- **A slow link waits, then drives you in.** If the 3D is slow to arrive, the game waits a minute with the picture up, then says "We'll drive you in instead" and takes you to the same camp.
+- **Each camp card links to its record.** "This camp's record on davelalande.com" opens the page that says what the public record has for that camp.
+- **Come back tomorrow.** A saved Week opens at your camp, says welcome by the part of the day, and shows a line about tomorrow.
+- More in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
+
+### November 26, 2026, 3:44 AM: The Week, and starting at camp
+
+- **Start at camp.** A new visitor now begins standing beside the rig on the camp's own pad, with a start card and a clear view. Two taps get you to a night. A stranger no longer lands on the Welcome window. One night starts an hour before tonight's real sunset, on any device.
+- **The Week.** Six nights, from Tuesday at 2 PM to Monday at 9 AM. Every forest has one camp everybody wants: the Target. The weather, fire rules, stream gauges and smoke are the real ones, frozen for the week. You pack four days of food, three of them bagged meals, and 130 miles of gas, and you can go to town any time. A neighbor may already be at the Target.
+- **Points are public.** Camp more nights, drive less, and the points follow. The weights are posted for anyone to read.
+- **The Week board.** It lists weeks that were replayed in the real game and checked, apart from weeks people played that were not checked. Season 1, the four-night trips, is finished, and the Season 1 rows stay readable. Right now the board lists the Quartzsite desert week.
+- More in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
+
+### November 25, 2026, 8:43 PM: Apalachicola, a bear, cameras, a drone, and real trees
+
+- **Apalachicola National Forest, Florida.** A new world around Camel Lake, with longleaf and slash pine flatwoods. The Forest Service roads that the USGS road layer leaves out are filled in, so the camps can be reached by road. That makes seven places.
+- **Trees from the federal record.** Every world now draws its trees from the federal vegetation map (LANDFIRE), so the forests hold the kinds of trees the record says grow there: aspen, western larch, whitebark and limber pine, cottonwood and willow in Montana, and pines and oaks in Louisiana and Florida.
+- **Worn wheel tracks.** Roads wear into two tracks, and your own tires leave prints. The ground is shaded where the wheels touch it.
+- **A bear can visit.** In bear country a bear can come to camp at night, and how you stowed your food matters.
+- More in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
+
+### November 23, 2026: Kisatchie National Forest, and water and toilets on the camp cards
+
+- **Kisatchie National Forest, Louisiana.** The first winter forest, in the Deep South, and the sixth place in the game.
+- **Nearest water and toilet.** Each camp card names the nearest recorded water and toilet, the map marks the water, and the town run says what is on the way.
+- **Something at the edge of camp on your first night.** The game's own deer or elk stands where you can see it. Press P to take its picture. The postcard is scored on light, distance and stillness. Which animal, if any, depends on the place, and the game shows one only where an agency page says it lives there.
+- **Calmer words about staying and cost.** "Usually 14 days on one site," and no hedging about free camping.
+
+### November 22, 2026: Two chase views and a quieter road
+
+- **Two new driving views behind the truck.** Chase near is low, the way a following car sees you. Chase far is high, to see the road ahead. Drag to swing round the truck in either.
+- **Four views now,** changed with F or View: Cockpit, Hood cam, Chase near and Chase far. A computer starts in Chase near, and a phone in the Cockpit view.
+- **The road sounds like dirt with the odd rock.** It varies, goes nearly quiet on smooth stretches, with a rare knock or scrape, branches only near the trees, and a lower engine.
+- **The features page shows all five real places,** Hurricane Cliffs in Utah included.
+- More in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
+
 ### November 19, 2026, 3:53 AM: Forest roads that drive like forest roads
 
 - **Dirt and rock.** Forest roads now look the way they drive: brown-grey dirt with rocks and cobbles worked in, two packed wheel tracks, and a rougher middle. Where the Forest Service records crushed rock, there is simply more stone in the dirt.
@@ -658,6 +718,9 @@ Right now [the preview](https://momatio.com/dispersed3d/try) is the same as the 
 
 ## Up next
 
+- **A clearer ride in.** While you drive, a short goal line at the top of the screen, and short cards about the real place you are passing through, each from a named source. Both are being looked at before they go live.
+- **A better cockpit view.** The truck's dash is being redrawn so it meets the roof pillars, and the van's dash goes back to how it was.
+- **The Week in more places.** Right now the Week board lists the Quartzsite desert. More forests follow.
 - **Watching the first strangers' first nights, and making whatever still stops them easier.**
 
 ## Ideas we're weighing
@@ -665,7 +728,6 @@ Right now [the preview](https://momatio.com/dispersed3d/try) is the same as the 
 Nobody is building these yet. Each waits on a decision. If one matters to you, [tell us](https://github.com/davelalande/dispersed3d-progress/issues/new?template=idea.yml).
 
 - **Smaller, faster photos on phones.** Compressed ground photos, so the forest loads quicker and uses less memory. On hold for now.
-- **Wildlife: a deer or an elk at dusk.** In the headlights, or down at the creek. We hold no record of which animals live where, so this one needs real range data first, or a plain line saying the animal is the game's.
 - **Read this card aloud, in the phone's own voice.** The camp, night, morning and trouble cards get one Read button. The phone speaks the words already on the card; a second tap stops it. It is the browser's voice, not Dave's, and the button says so. If the phone cannot speak, the button is not there.
 
 ---

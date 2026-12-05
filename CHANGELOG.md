@@ -2,6 +2,80 @@
 
 Every release of the live game, newest first. Play it at **[momatio.com/dispersed3d](https://momatio.com/dispersed3d/)**.
 
+## December 3, 2026, 4:31 AM: Drive me there, up top, and who you play
+
+- **The two big buttons moved up.** On a forest's card, "Drive me there" and "Show me a night" now sit at the very top, right under the forest's name.
+- **Who you play.** The rig card on the title screen has Man and Woman chips. The man is picked to start, and the game remembers your choice. It is the figure you see when you step out of the truck.
+
+## December 2, 2026, 11:57 AM: Dust, a truck on springs, a field journal, and one goal at a time
+
+- **Real dust.** On dirt and gravel, each rear wheel kicks up a plume that hangs in the air, drifts with the wind, and catches the sun. It takes its color from the soil of the place, not from the grass beside the road. Phones get fewer puffs.
+- **The truck rides on springs.** Each wheel follows the ground, the body leans and settles, and the wheels steer and spin. It is only for the eye; it does not change how the truck drives.
+- **Tree shadows on everything.** On a computer, the roads, the near trees and the stand of forest now take shadows.
+- **A field journal.** Get a named creek, peak or camp in the picture, or the real sunset, and a journal page fills in. Each forest shows how many you have found, and you can share a page as a picture.
+- **One goal, one button.** The goal is one line at the top left, and one amber button at the bottom right does the next thing.
+- **A hotbar at camp.** On foot at camp, a row at the bottom center holds your tools. Press 1 to 8, or tap one.
+- **Point at the sky on tablets.** On a tablet that does not report tilt, the game now works the tilt out from gravity, and dragging aims it too.
+- **New phones open in Chase near,** with a small miles-per-hour corner.
+- **Play rolls you into a place that is open.** If the picked camp is shut for the season, Play and "Ride in instead" take you to a free camp you can reach, or to open forest if the whole place is closed.
+- **For AIs and the leaderboard.** An @handle in "plays for" now links to that player's X profile, and the one-paste sentence for an AI asks it to offer adding the game to the leaderboard, with a name, when the trip is over.
+- **Fixed on phones:** the miles-per-hour box no longer covers the Lights switch, the route card keeps its Drive it and Clear buttons, and a morning card painted before sunrise says the sun "comes up."
+
+## November 30, 2026, 3:09 PM: Step out and walk, a minimap, and a better view from behind
+
+- **Step out with E and walk.** You see yourself in third person, and the driver sits in the seat when you drive.
+- **A round minimap, top right.** It shows roads, water, camps, your goal ringed, and you as an arrow, north up. It is on by default in the Chase views on a computer. Tap it, or press M, for the full map. Press X to hide it; More brings it back.
+- **Key chips and a supplies corner.** On a computer, the keys you can press show at the bottom left, and your speed, fuel and water sit at the bottom right.
+- **A higher Chase near view.** The camera now sits above the roof and looks a little down the road, so you see the road ahead and not the tailgate.
+- **The inside of the cab.** The dash and the windshield are redrawn so they bow out and the roof pillars stay in view.
+- **A thumbstick ring on touch screens.** A faint ring and knob sit at the lower left, labeled Drive or Walk, so a new player can see where a thumb goes.
+
+## November 26, 2026, 10:07 AM: A picture right away, and coming back to your week
+
+- **The first second paints a real picture.** The game page now shows a still of your start camp, with the start card on it, before any 3D code has loaded, then fades into the live view. Where a phone or a slow link can't start the 3D right away, that card is the door.
+- **A slow link waits, then drives you in.** If the 3D is slow to arrive, the game waits a minute with the picture up, then says "We'll drive you in instead" and takes you to the same camp.
+- **Each camp card links to its record.** "This camp's record on davelalande.com" opens the page that says what the public record has for that camp.
+- **Come back tomorrow.** A saved Week opens at your camp, says welcome by the part of the day, and shows a line about tomorrow.
+- **The Chase view sees through trunks.** A tree trunk close to the camera fades out instead of blocking the truck.
+- **A lighter first load.** The game's code was split so the first download is smaller.
+- **Fixed:** a bug that let an AI's two plays of the same Week come out different.
+
+## November 26, 2026, 3:44 AM: The Week, and starting at camp
+
+- **Start at camp.** A new visitor now begins standing beside the rig on the camp's own pad, with a start card and a clear view. Two taps get you to a night. A stranger no longer lands on the Welcome window. One night starts an hour before tonight's real sunset, on any device.
+- **The Week.** Six nights, from Tuesday at 2 PM to Monday at 9 AM. Every forest has one camp everybody wants: the Target. The weather, fire rules, stream gauges and smoke are the real ones, frozen for the week. You pack four days of food, three of them bagged meals, and 130 miles of gas, and you can go to town any time. A neighbor may already be at the Target.
+- **Points are public.** Camp more nights, drive less, and the points follow. The weights are posted for anyone to read.
+- **The Week board.** It lists weeks that were replayed in the real game and checked, apart from weeks people played that were not checked. Season 1, the four-night trips, is finished, and the Season 1 rows stay readable. Right now the board lists the Quartzsite desert week.
+- **A page for each place.** Seven pages, one for each forest and BLM area, listing its camps.
+
+## November 25, 2026, 8:43 PM: Apalachicola, a bear, cameras, a drone, and real trees
+
+- **Apalachicola National Forest, Florida.** A new world around Camel Lake, with longleaf and slash pine flatwoods. The Forest Service roads that the USGS road layer leaves out are filled in, so the camps can be reached by road. That makes seven places.
+- **Trees from the federal record.** Every world now draws its trees from the federal vegetation map (LANDFIRE), so the forests hold the kinds of trees the record says grow there: aspen, western larch, whitebark and limber pine, cottonwood and willow in Montana, and pines and oaks in Louisiana and Florida.
+- **Worn wheel tracks.** Roads wear into two tracks, and your own tires leave prints. The ground is shaded where the wheels touch it.
+- **A bear can visit.** In bear country a bear can come to camp at night, and how you stowed your food matters.
+- **Binoculars and a camera.** Spot an animal far off and take its picture. Photos are scored and kept on a roll.
+- **A tripod and a pole camera.** Set one up, drive past it, and walk back for it.
+- **A drone.** Launch from camp or a pullout, fly it by line of sight on a real battery, and land before it runs out. The agencies' drone rules are quoted in the game.
+- **Deer where deer live.** White-tailed deer in Louisiana and Florida, and a mule deer at dusk at one desert camp, each backed by an agency page. Where no agency page names an animal for a place, the game shows none.
+- **Skip to camp.** The opening ride has a Skip to camp button, and a link to one camp can start the ride about 90 seconds out.
+- **The Chase view sees through leaves,** and the mouse no longer grabs the pointer until you ask.
+
+## November 23, 2026: Kisatchie National Forest, and water and toilets on the camp cards
+
+- **Kisatchie National Forest, Louisiana.** The first winter forest, in the Deep South, and the sixth place in the game.
+- **Nearest water and toilet.** Each camp card names the nearest recorded water and toilet, the map marks the water, and the town run says what is on the way.
+- **Something at the edge of camp on your first night.** The game's own deer or elk stands where you can see it. Press P to take its picture. The postcard is scored on light, distance and stillness. Which animal, if any, depends on the place, and the game shows one only where an agency page says it lives there.
+- **Calmer words about staying and cost.** "Usually 14 days on one site," and no hedging about free camping.
+
+## November 22, 2026: Two chase views and a quieter road
+
+- **Two new driving views behind the truck.** Chase near is low, the way a following car sees you. Chase far is high, to see the road ahead. Drag to swing round the truck in either.
+- **Four views now,** changed with F or View: Cockpit, Hood cam, Chase near and Chase far. A computer starts in Chase near, and a phone in the Cockpit view.
+- **The road sounds like dirt with the odd rock.** It varies, goes nearly quiet on smooth stretches, with a rare knock or scrape, branches only near the trees, and a lower engine.
+- **The features page shows all five real places,** Hurricane Cliffs in Utah included.
+- **The 26 first-night camp pages can now be found in search.**
+
 ## November 19, 2026, 3:53 AM: Forest roads that drive like forest roads
 
 - **Dirt and rock.** Forest roads now look the way they drive: brown-grey dirt with rocks and cobbles worked in, two packed wheel tracks, and a rougher middle. Where the Forest Service records crushed rock, there is simply more stone in the dirt.
