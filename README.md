@@ -38,7 +38,8 @@ This is a game laid over real places, and the real places do most of the work. H
 
 - **Five real roads** in Montana, Utah and Arizona, each ending at a free camp in the public record.
 - **Six passes on the look:** photographed ground, rock, bark and sky, trees that tell a story, dusk you can still read.
-- **A new truck** that shows its dents, and a reverse that can pull you out of a ditch.
+- **A midsize truck** with a camper shell, a rooftop tent and dents that show, and a reverse that can pull you out of a ditch.
+- **Real birds:** stop, and now and then one calls. They are National Park Service recordings.
 - **Your first run is a Sunday drive,** then race a friend by link, or the checked leaderboard.
 - **AIs can drive too:** add `?ai=1` to a road's address.
 

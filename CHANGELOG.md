@@ -2,7 +2,7 @@
 
 Every release of the live game, newest first. Play it at **[momatio.com/dispersed3d](https://momatio.com/dispersed3d/)**.
 
-## December 23, 2026: Dispersed 3D 2027, three weeks in (build @@BUILD@@)
+## December 23, 2026: Dispersed 3D 2027, three weeks in (build 70fd5339)
 
 On December 9 a new game, **Dispersed 3D 2027**, took over at the same address. You drive one real dirt road to one real free camp before dark. The original four-night game below is retired. Here is everything since.
 
@@ -22,10 +22,14 @@ On December 9 a new game, **Dispersed 3D 2027**, took over at the same address. 
 
 **The truck**
 
-- A new truck, built in Blender from scratch. Phones get a lighter one.
+- A midsize truck with a camper shell, a rooftop tent and real glass, built in Blender from scratch. It is the size you would really take up these roads. Phones get a lighter one.
 - Damage you can see. A hit dents the body. A hard one leaves the truck limping and ends a timed run.
 - Reverse is slow and strong, so it can pull you out of a ditch.
 - A pace tag by the speed: it says when the next bend wants less.
+
+**The sound of a stop**
+
+- Stop the truck and wait. Now and then you hear one real bird that people report near that road in that month: a raven, a Clark's nutcracker, a white-crowned sparrow, or a poorwill after sunset. They are National Park Service recordings, with no wind or hiss under them.
 
 **Playing**
 
