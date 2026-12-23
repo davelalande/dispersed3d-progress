@@ -6,7 +6,13 @@ Jump to: [Live](#live) | [In the preview now](#in-the-preview-now) | [Up next](#
 
 ## Live
 
-Everything below is in the game you can play today, newest release first.
+### December 23, 2026: Dispersed 3D 2027
+
+A new game took over at the same address on December 9: five real roads, each to one free camp before dark. Everything in it is in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
+
+### The original game, now retired
+
+Everything below was in the original four-night game, newest release first. Its preview, "Up next" and ideas lists are kept as they stood on December 3.
 
 ### December 3, 2026, 4:31 AM: Drive me there, up top, and who you play
 

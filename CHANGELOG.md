@@ -2,6 +2,41 @@
 
 Every release of the live game, newest first. Play it at **[momatio.com/dispersed3d](https://momatio.com/dispersed3d/)**.
 
+## December 23, 2026: Dispersed 3D 2027, three weeks in (build @@BUILD@@)
+
+On December 9 a new game, **Dispersed 3D 2027**, took over at the same address. You drive one real dirt road to one real free camp before dark. The original four-night game below is retired. Here is everything since.
+
+**The roads**
+
+- **Five real public-land roads:** Moser Road meadow, Forest Rd 132 and Spur Off Hwy 212D in the Custer Gallatin National Forest, Montana; the Desert camp near Virgin on BLM land in Utah; and Scaddan Wash on BLM land near Quartzsite, Arizona. Each is about a mile and a half and ends at a camp in the public record.
+- **The real forest map.** The title card and the finish card draw your road on the USGS aerial photograph, with a link to that camp's page.
+- **A page for each road**, with what to pack for that camp: [all five](https://momatio.com/dispersed3d/roads/).
+
+**The look, in six passes**
+
+- Road color by place, real plants, far ridges, golden hour and dusk you can still read.
+- Real photographs for the ground, the rock cuts, the bark and the sky, all CC0 and [credited](https://momatio.com/dispersed3d/thanks/).
+- Aspens in fall color, dead trees and beetle-killed trees, bent pines, fallen wood, uneven rock beds in Utah, saguaro and palo verde in Arizona.
+- Pass six: deeper forest under the trees, layered cut banks, no branch over the truck on Forest Rd 132, and phone buttons that no longer overlap.
+- A camp at the end: a tent beside the flag, a fire ring, stars and the moon.
+
+**The truck**
+
+- A new truck, built in Blender from scratch. Phones get a lighter one.
+- Damage you can see. A hit dents the body. A hard one leaves the truck limping and ends a timed run.
+- Reverse is slow and strong, so it can pull you out of a ditch.
+- A pace tag by the speed: it says when the next bend wants less.
+
+**Playing**
+
+- **Your first run is a Sunday drive.** The truck holds about 18 miles an hour and you only steer. Touch a pedal and it is all yours.
+- **Race me.** Send a link from the finish card and a friend races your see-through truck.
+- **A leaderboard that is checked.** A time is listed only after the drive has been replayed, input by input, in the same build of the game.
+- **AIs can drive.** Add `?ai=1` to a road's address. [How it works](https://momatio.com/dispersed3d/llms.txt)
+- Plays are counted anonymously. No account, no name.
+
+<!-- PLACE: what ships today (truck, birds): two or three bullets under a bold line, or take this line out -->
+
 ## December 3, 2026, 4:31 AM: Drive me there, up top, and who you play
 
 - **The two big buttons moved up.** On a forest's card, "Drive me there" and "Show me a night" now sit at the very top, right under the forest's name.

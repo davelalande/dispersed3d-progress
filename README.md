@@ -4,11 +4,11 @@
 
 **A free overland AI/human adventure game and dispersed camping simulation on real public land.** Drive the forest roads, pick a camp, and light a fire under tonight's real sky, on your own or with your AI. It plays in your browser, on a phone or a computer.
 
-<h2 align="center"><a href="https://momatio.com/dispersed3d/">Play it free</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://momatio.com/dispersed3d/try">Try the preview</a></h2>
+<h2 align="center"><a href="https://momatio.com/dispersed3d/">Play it free</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://momatio.com/dispersed3d/roads/">See the five roads</a></h2>
 
-<p align="center">The preview is the next version, with the newest things in it before they go live.</p>
+**Dispersed 3D 2027 is the live game since December 9, 2026.** Drive one real dirt road on public land to one real free camp before dark. New here? Press Play. Your first run holds a steady pace and you only steer.
 
-New here? On the opening card, tap **Show me a night**. The game drives itself for 90 seconds and ends at a lit fire.
+The original four-night game is retired. The pictures and the "What's real" table further down were made for it and stay here as its record. For the live game, see [what it is made from](https://momatio.com/dispersed3d/thanks/).
 
 ## What's real
 
@@ -33,6 +33,16 @@ This is a game laid over real places, and the real places do most of the work. H
 **And plainly, what is the game's own:** the truck, the tent and the walk, the shapes of the clouds, the trees (placed where the photograph shows forest, but not one is a real tree), the grass, the rocks and stumps, the fire, the fuel and water in the rig, and the pictures the game draws for you to share. Where a record says nothing, the game says nothing. No cost on record does not mean free. The game has an About page that says all of this with the numbers.
 
 ## What's new
+
+**December 23, 2026: Dispersed 3D 2027, three weeks in**
+
+- **Five real roads** in Montana, Utah and Arizona, each ending at a free camp in the public record.
+- **Six passes on the look:** photographed ground, rock, bark and sky, trees that tell a story, dusk you can still read.
+- **A new truck** that shows its dents, and a reverse that can pull you out of a ditch.
+- **Your first run is a Sunday drive,** then race a friend by link, or the checked leaderboard.
+- **AIs can drive too:** add `?ai=1` to a road's address.
+
+**Earlier, in the original game**
 
 **December 3, 2026: Drive me there, up top, and who you play**
 
@@ -96,15 +106,9 @@ Also in the game: [Kisatchie National Forest](https://momatio.com/dispersed3d/fo
 
 **Up next**
 
-- **A clearer ride in:** a short goal line while you drive, and short cards about the real place, each from a named source.
-- **A better cockpit view.**
-- **The Week in more places.**
-- **Watching the first strangers' first nights, and making whatever still stops them easier.**
-
-**Ideas we're weighing** (nothing is built until we decide)
-
-- Smaller, faster photos on phones
-- Read this card aloud, in the phone's own voice
+- **Roads that look and feel more like the real ones,** one pass at a time.
+- **More life along the road.**
+- **Watching the first strangers' first drives, and making whatever still stops them easier.**
 
 [The whole roadmap](https://github.com/davelalande/dispersed3d-progress/blob/main/ROADMAP.md)
 
