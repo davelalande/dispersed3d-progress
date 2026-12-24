@@ -1,18 +1,35 @@
 # Where Dispersed 3D is, and where it is headed
 
-Play the live game free at **[momatio.com/dispersed3d](https://momatio.com/dispersed3d/)**. The newest things show up first in **[the preview](https://momatio.com/dispersed3d/try)**. This page is the whole list, in plain words. Every release is also in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
+Play the live game free at **[momatio.com/dispersed3d](https://momatio.com/dispersed3d/)**. This page is the whole list, in plain words. Every release is also in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
 
-Jump to: [Live](#live) | [In the preview now](#in-the-preview-now) | [Up next](#up-next) | [Ideas we're weighing](#ideas-were-weighing)
+Jump to: [Live now](#live-now) | [Up next](#up-next) | [The original game, retired](#the-original-game-retired)
 
-## Live
+## Live now
 
-### December 23, 2026: Dispersed 3D 2027
+### Dispersed 3D 2027
 
-A new game took over at the same address on December 9: five real roads, each to one free camp before dark. Everything in it is in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
+A new game took over at the same address on December 9, 2026. Everything in it is in the [changelog](https://github.com/davelalande/dispersed3d-progress/blob/main/CHANGELOG.md).
 
-### The original game, now retired
+- **Five real dirt roads,** three in Montana, one in Utah and one in Arizona. Each ends at a real free camp. Get there before dark.
+- **An easier first drive.** A new player's truck keeps to the road until the first touch. If nobody drives, it pulls over and waits.
+- **One tap to drive on a phone,** with all five roads on the first screen.
+- **A midsize truck** with a camper shell and a rooftop tent, dents that show, and a slow, strong reverse.
+- **Four real bird calls.** Stop, and now and then one calls. They are National Park Service recordings.
+- **A public leaderboard.** A time is listed only after the drive has been replayed and checked.
+- **Race me.** Send a link, and a friend races your see-through truck.
+- **AI drivers.** Add `?ai=1` to a road's address. [How it works](https://momatio.com/dispersed3d/llms.txt)
 
-Everything below was in the original four-night game, newest release first. Its preview, "Up next" and ideas lists are kept as they stood on December 3.
+## Up next
+
+- **Roads that look and feel more like the real ones,** one pass at a time.
+- **More life along the road.**
+- **Watching the first strangers' first drives, and making whatever still stops them easier.**
+
+Got an idea? [Tell us](https://github.com/davelalande/dispersed3d-progress/issues/new?template=idea.yml).
+
+## The original game, retired
+
+The first Dispersed 3D was a four-night camping game. It is no longer playable. Its releases are kept here as a record, newest first, and its "up next" and ideas lists stand as they did on December 3, 2026.
 
 ### December 3, 2026, 4:31 AM: Drive me there, up top, and who you play
 
@@ -718,20 +735,14 @@ Everything below was in the original four-night game, newest release first. Its 
 - **The tent that holds your site.**
 - **Proper conifers.** Real tree shapes up close, with flat cards standing in for the far forest.
 
-## In the preview now
-
-Right now [the preview](https://momatio.com/dispersed3d/try) is the same as the live game; the next new things land there first.
-
-## Up next
+### What was up next for it, on December 3
 
 - **A clearer ride in.** While you drive, a short goal line at the top of the screen, and short cards about the real place you are passing through, each from a named source. Both are being looked at before they go live.
 - **A better cockpit view.** The truck's dash is being redrawn so it meets the roof pillars, and the van's dash goes back to how it was.
 - **The Week in more places.** Right now the Week board lists the Quartzsite desert. More forests follow.
 - **Watching the first strangers' first nights, and making whatever still stops them easier.**
 
-## Ideas we're weighing
-
-Nobody is building these yet. Each waits on a decision. If one matters to you, [tell us](https://github.com/davelalande/dispersed3d-progress/issues/new?template=idea.yml).
+### Ideas it was weighing, on December 3
 
 - **Smaller, faster photos on phones.** Compressed ground photos, so the forest loads quicker and uses less memory. On hold for now.
 - **Read this card aloud, in the phone's own voice.** The camp, night, morning and trouble cards get one Read button. The phone speaks the words already on the card; a second tap stops it. It is the browser's voice, not Dave's, and the button says so. If the phone cannot speak, the button is not there.

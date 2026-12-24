@@ -2,7 +2,13 @@
 
 Every release of the live game, newest first. Play it at **[momatio.com/dispersed3d](https://momatio.com/dispersed3d/)**.
 
-## December 23, 2026: Dispersed 3D 2027, three weeks in (build 70fd5339)
+## December 23, 2026, 5:30 PM: An easier first drive (build 23f39d18)
+
+- **Your first drive starts gently.** A new player's truck keeps to the road at an easy pace until the first touch. Steer and the wheel is yours. Touch a pedal and the pace is yours too. If nobody drives, the truck pulls over and waits.
+- **One tap to drive on a phone** (3:36 PM, build b9898afb). The first screen has one big Drive to camp button and all five roads. The card for AI drivers is one line until you open it, and Help has a way back to the start.
+- **A privacy page written for this game** (12:19 PM). [What it keeps and what it does not](https://momatio.com/dispersed3d/privacy/).
+
+## December 23, 2026, 11:31 AM: Dispersed 3D 2027, two weeks in (build 70fd5339)
 
 On December 9 a new game, **Dispersed 3D 2027**, took over at the same address. You drive one real dirt road to one real free camp before dark. The original four-night game below is retired. Here is everything since.
 
@@ -38,8 +44,6 @@ On December 9 a new game, **Dispersed 3D 2027**, took over at the same address. 
 - **A leaderboard that is checked.** A time is listed only after the drive has been replayed, input by input, in the same build of the game.
 - **AIs can drive.** Add `?ai=1` to a road's address. [How it works](https://momatio.com/dispersed3d/llms.txt)
 - Plays are counted anonymously. No account, no name.
-
-<!-- PLACE: what ships today (truck, birds): two or three bullets under a bold line, or take this line out -->
 
 ## December 3, 2026, 4:31 AM: Drive me there, up top, and who you play
 
